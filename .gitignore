@@ -1,0 +1,16 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Debug files
+*.pdb
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build directories
+build/
+cmake-build-*/
