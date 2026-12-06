@@ -3,6 +3,15 @@
 A terminal-based maze game written in C for Windows, featuring
 random maze generation, shortest-path hints and progressive difficulty.
 
+## Project Status
+
+This project is currently under active development.
+New features, improvements and optimizations will be added over time.
+
+## Gameplay
+
+![Maze Game Screenshot](screenshots/gameplay.png)
+
 ## Features
 
 - Random maze generation using DFS
